@@ -1,1 +1,1 @@
-https://github.com/RoJoSaVs/CarpoolingTEC/blob/master/DiagramaArquitectura.png
+![](https://github.com/RoJoSaVs/CarpoolingTEC/blob/master/DiagramaArquitectura.png)
