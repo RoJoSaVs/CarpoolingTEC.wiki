@@ -1,0 +1,2 @@
+**Grafo:**
+En matemáticas y ciencias de la computación, un grafo es un conjunto de objetos llamados vértices o nodos unidos por enlaces llamados aristas o arcos, que permiten representar relaciones binarias entre elementos de un conjunto.​ Esta estructura se implementó para modelar los posibles destinos que tendrán los usuarios de la aplicación. Se asignó un valor de 30 a la cantidad de nodos que existirán dentro del grafo. Además de esto se generó de forma aleatoria el peso que tendrán las aristas.
