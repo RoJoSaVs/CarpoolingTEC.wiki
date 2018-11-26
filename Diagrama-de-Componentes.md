@@ -1,1 +1,1 @@
-asf
+![](https://github.com/RoJoSaVs/CarpoolingTEC/blob/master/DiagramaComponentes.png)
